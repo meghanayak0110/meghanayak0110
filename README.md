@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Megha
 
-<!--
-**meghanayak0110/meghanayak0110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MSc Data Science and Artificial Intelligence student at Middlesex University Dubai, with 4+ years of technical support experience at AWS and ResMed.
 
-Here are some ideas to get you started:
+## What I work with
+- **Programming:** Python (Pandas, scikit-learn), currently refreshing SQL
+- **Machine learning:** Logistic Regression, Decision Trees, Random Forest
+- **Tools:** Dataiku, Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Studying for my MSc (expected September 2027)
+- Preparing my machine learning projects to share here
+- Looking for data science and data analyst internships or entry-level roles in the UAE
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/megha-nayak-902a34221)
