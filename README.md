@@ -7,9 +7,12 @@ I'm an MSc Data Science and Artificial Intelligence student at Middlesex Univers
 - **Machine learning:** Logistic Regression, Decision Trees, Random Forest
 - **Tools:** Dataiku, Excel
 
+## Projects
+- [Telecom Customer Churn Prediction](https://github.com/meghanayak0110/telecom-customer-churn): finding which customers are likely to leave, using Python and scikit-learn
+
 ## Currently
 - Studying for my MSc (expected September 2027)
-- Preparing my machine learning projects to share here
+- Adding more data science projects here
 - Looking for data science and data analyst internships or entry-level roles in the UAE
 
 ## Connect
