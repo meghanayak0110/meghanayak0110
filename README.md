@@ -9,6 +9,7 @@ I'm an MSc Data Science and Artificial Intelligence student at Middlesex Univers
 
 ## Projects
 - [Telecom Customer Churn Prediction](https://github.com/meghanayak0110/telecom-customer-churn): finding which customers are likely to leave, using Python and scikit-learn
+- [Airbnb Listing Success Prediction](https://github.com/meghanayak0110/airbnb-listing-success): predicting successful London listings, using Dataiku
 
 ## Currently
 - Studying for my MSc (expected September 2027)
